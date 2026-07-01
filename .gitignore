@@ -1,0 +1,111 @@
+# -----------------------
+# Python
+# -----------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage/
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# -----------------------
+# Environment Variables
+# -----------------------
+.env
+.env.*
+!.env.example
+
+# -----------------------
+# IDEs
+# -----------------------
+.vscode/
+.idea/
+*.iml
+
+# -----------------------
+# OS Files
+# -----------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------
+# Logs
+# -----------------------
+logs/
+*.log
+
+# -----------------------
+# Build
+# -----------------------
+dist/
+build/
+*.egg-info/
+
+# -----------------------
+# Jupyter
+# -----------------------
+.ipynb_checkpoints/
+
+# -----------------------
+# Docker
+# -----------------------
+docker-compose.override.yml
+
+# -----------------------
+# Kubernetes
+# -----------------------
+*.kubeconfig
+
+# -----------------------
+# Terraform
+# -----------------------
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# -----------------------
+# AWS
+# -----------------------
+.aws/
+
+# -----------------------
+# Secrets & Keys
+# -----------------------
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+
+# -----------------------
+# AI Models & Vector DB
+# -----------------------
+models/
+vector_store/
+chroma_db/
+faiss_index/
+*.faiss
+
+# -----------------------
+# LangSmith
+# -----------------------
+.langsmith/
+
+# -----------------------
+# Temporary
+# -----------------------
+.cache/
+tmp/
+temp/
