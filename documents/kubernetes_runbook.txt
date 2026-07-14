@@ -1,0 +1,27 @@
+CrashLoopBackOff Troubleshooting Guide
+
+Cause 1
+
+Incorrect Environment Variables
+
+Cause 2
+
+Database Connection Failure
+
+Cause 3
+
+ImagePullBackOff
+
+Cause 4
+
+Application Crash
+
+Resolution
+
+Check kubectl describe pod
+
+Check pod logs
+
+Check Secrets
+
+Check ConfigMaps
